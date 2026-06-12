@@ -1,7 +1,6 @@
-#include <iostream>
-#include <string>
-#include <limits>
-#include <Player.hpp>
+#pragma once
+
+#include "Player.hpp"
 using namespace std;
 
 class ProfessorOak {

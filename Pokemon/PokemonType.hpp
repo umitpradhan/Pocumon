@@ -1,3 +1,6 @@
+#pragma once
+using namespace std;
+
 enum class PokemonType {
     NORMAL,
     FIRE,

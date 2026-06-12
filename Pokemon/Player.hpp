@@ -1,6 +1,7 @@
-#include <iostream>
-#include <string>
-#include <Pokemon.hpp>
+#pragma once
+// #include <iostream>
+// #include <string>
+#include "Pokemon.hpp"
 using namespace std;
 
 class Player {

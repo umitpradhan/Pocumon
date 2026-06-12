@@ -1,11 +1,10 @@
 #include <iostream>
 #include <string>
-#include <limits>
-#include <Player.hpp>
-#include <Pokemon.hpp>
-#include <PokemonType.hpp>
-#include <ProfessorOak.hpp>
-#include <Utility.hpp>
+#include "ProfessorOak.hpp"
+// #include "Player.hpp"
+// #include "Pokemon.hpp"
+// #include "PokemonType.hpp"
+#include "Utility.hpp"
 using namespace std;
    
     
@@ -37,7 +36,11 @@ using namespace std;
         Utility :: waitForEnter(); 
         int starterChoice; 
         cout << name << ": So, which one will it be? Enter the number of your choice: "; 
-        getline(std::cin, std::to_string(starterChoice));  
+        string starterChoiceInput;
+        getline(std::cin, starterChoiceInput);
+        if (!starterChoiceInput.empty()) {
+            starterChoice = stoi(starterChoiceInput);
+        }
         player.choosePokemon(starterChoice);
         Utility :: waitForEnter(); 
     }
@@ -56,7 +59,11 @@ using namespace std;
         Utility :: waitForEnter();
         int healingItemChoice;
         cout << name << ": So, which one will it be? Enter the number of your choice: "; 
-        getline(std::cin, std::to_string(healingItemChoice));
+        string healingItemChoiceInput;
+        getline(std::cin, healingItemChoiceInput);
+        if (!healingItemChoiceInput.empty()) {
+            healingItemChoice = stoi(healingItemChoiceInput);
+        }
         player.chooseHealingItem(healingItemChoice);
         Utility :: waitForEnter();
         
@@ -75,7 +82,11 @@ using namespace std;
         cout << "4. Max Potion\n"; 
         int battleItemChoice;
         cout << name << ": So, which one will it be? Enter the number of your choice: "; 
-        getline(std::cin, std::to_string(battleItemChoice));
+        string battleItemChoiceInput;
+        getline(std::cin, battleItemChoiceInput);
+        if (!battleItemChoiceInput.empty()) {
+            battleItemChoice = stoi(battleItemChoiceInput);
+        }
         player.chooseBattleItem(battleItemChoice);
         Utility :: waitForEnter();
     }

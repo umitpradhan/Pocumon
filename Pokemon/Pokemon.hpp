@@ -1,6 +1,9 @@
-#include <string>
-#include <PokemonType.hpp>
+#pragma once
+// #include <string>
+// #include <iostream>
+#include "PokemonType.hpp"
 using namespace std;
+
 
 class Pokemon{
     public:

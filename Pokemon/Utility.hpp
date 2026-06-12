@@ -1,3 +1,6 @@
+#pragma once
+using namespace std;
+
 class Utility{
     public: 
         // Function to clear the console
